@@ -1,3 +1,12 @@
+# How to use
+
+1. Find complete XPath (root to node) by using `uiautomatorviewer`
+
+2. In your code, use `withXPath('/new/xpath/string')` to get the element.
+
+Currently only complete xPath queries are supported. We plan to add support for selecting elements using shorthand `//` or using attributes `@` selectors in future.
+
+# Implementation Details
 XPath Matching with Espresso is Tricky!
 
 In `uiautomatorviewer`, you see a different tree than what you see while `espresso` is running the test. We will call these as [UIA Hierarchy] and [Runtime Hierarchy]. 
