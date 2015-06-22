@@ -2,7 +2,7 @@
 
 1. Find complete XPath (root to node) by using `uiautomatorviewer`
 
-2. In your code, use `withXPath('/new/xpath/string')` to get the element.
+2. In your code, use `withXPath("/new/xpath/string")` or  `withXPath2("/new/xpath/string")` to get the reference to the element in your espresso test.
 
 Currently only complete xPath queries are supported. We plan to add support for selecting elements using shorthand `//` or using attributes `@` selectors in future.
 
